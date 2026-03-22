@@ -1,15 +1,15 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import shivaDarkFrame from "@/assets/lifestyle/shiva-dark-frame.jpg";
-import crystalLampImg from "@assets/Gemini_Generated_Image_8dzrhm8dzrhm8dzr_1774099982885.png";
-import giftingImg from "@/assets/categories/gift-sets.png";
+import ledFrameImg from "@/assets/categories/led-photo-frames.jpg";
+import crystalLampImg from "@/assets/lifestyle/shiva-pooja-room.jpg";
+import giftingImg from "@/assets/lifestyle/ganesha-gift-frame.jpg";
 
 const categories = [
   {
     title: "LED Photo Frames",
     description: "Divine deity LED frames with warm golden glow for meditation & devotion",
-    image: shivaDarkFrame,
+    image: ledFrameImg,
     href: "/collections/led-frames",
     count: "5 Products",
   },
@@ -18,7 +18,7 @@ const categories = [
     description: "Precision-engraved deity crystal lamps with illuminated LED bases",
     image: crystalLampImg,
     href: "/collections/crystal-lamps",
-    count: "10 Products",
+    count: "4 Products",
   },
   {
     title: "Premium Gift Sets",

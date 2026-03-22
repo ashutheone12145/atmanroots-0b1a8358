@@ -3,12 +3,12 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Star, ShoppingBag, Shield, Truck, RotateCcw } from "lucide-react";
 import shivaDarkFrame from "@/assets/lifestyle/shiva-dark-frame.jpg";
-import shivaPoojaRoom from "@/assets/lifestyle/shiva-pooja-room.jpg";
-import shivaFamilyRoom from "@/assets/lifestyle/shiva-family-room.jpg";
-import ramPoojaFrame from "@/assets/lifestyle/ram-pooja-frame.jpg";
+import poojaRoomImg from "@/assets/lifestyle/pooja-room.jpg";
+import familyRoomImg from "@/assets/lifestyle/family-room.jpg";
+import ramPoojaFrame from "@/assets/products/ram-pooja-frame.jpg";
 import { useState } from "react";
 
-const productImages = [shivaDarkFrame, shivaPoojaRoom, shivaFamilyRoom, ramPoojaFrame];
+const productImages = [shivaDarkFrame, poojaRoomImg, familyRoomImg, ramPoojaFrame];
 const imageLabels = ["Night Glow", "In Pooja Room", "Family Room", "Ram Frame"];
 
 export const FeaturedProduct = () => {

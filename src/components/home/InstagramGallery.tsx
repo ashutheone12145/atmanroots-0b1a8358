@@ -13,14 +13,14 @@ import ramPoojaFrame from "@/assets/lifestyle/ram-pooja-frame.jpg";
 import hanumanLivingRoom from "@/assets/lifestyle/hanuman-living-room.jpg";
 
 const galleryImages = [
-  { src: shivaDarkFrame, alt: "Lord Shiva LED Photo Frame", likes: 1247, productSlug: "ganesha-crystal-lamp" },
-  { src: shivaPoojaRoom, alt: "Shiva LED Frame in Pooja Room", likes: 982, productSlug: "ganesha-crystal-lamp" },
-  { src: krishnaFrame, alt: "Lord Krishna LED Photo Frame", likes: 1456, productSlug: "ganesha-crystal-lamp" },
-  { src: ganeshaGiftFrame, alt: "Ganesha LED Frame — Perfect Gift", likes: 867, productSlug: "ganesha-crystal-lamp" },
-  { src: ramPoojaFrame, alt: "Lord Ram LED Frame in Pooja Room", likes: 1123, productSlug: "ganesha-crystal-lamp" },
-  { src: hanumanLivingRoom, alt: "Hanuman LED Frame in Living Room", likes: 934, productSlug: "ganesha-crystal-lamp" },
-  { src: shivaFamilyRoom, alt: "Shiva LED Frame with Family", likes: 1089, productSlug: "ganesha-crystal-lamp" },
-  { src: shivaDarkFrame, alt: "Shiva LED Frame Glowing", likes: 756, productSlug: "ganesha-crystal-lamp" },
+  { src: shivaDarkFrame, alt: "Lord Shiva LED Photo Frame", likes: 1247, productSlug: "shiva-led-frame" },
+  { src: shivaPoojaRoom, alt: "Shiva LED Frame in Pooja Room", likes: 982, productSlug: "shiva-led-frame" },
+  { src: krishnaFrame, alt: "Lord Krishna LED Photo Frame", likes: 1456, productSlug: "krishna-led-frame" },
+  { src: ganeshaGiftFrame, alt: "Ganesha LED Frame — Perfect Gift", likes: 867, productSlug: "ganesha-led-frame" },
+  { src: ramPoojaFrame, alt: "Lord Ram LED Frame in Pooja Room", likes: 1123, productSlug: "ram-led-frame" },
+  { src: hanumanLivingRoom, alt: "Hanuman LED Frame in Living Room", likes: 934, productSlug: "hanuman-led-frame" },
+  { src: shivaFamilyRoom, alt: "Shiva LED Frame with Family", likes: 1089, productSlug: "shiva-led-frame" },
+  { src: shivaDarkFrame, alt: "Shiva LED Frame Glowing", likes: 756, productSlug: "shiva-led-frame" },
 ];
 
 interface InstagramGalleryProps {

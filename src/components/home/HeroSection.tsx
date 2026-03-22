@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
-import heroImage from "@/assets/lifestyle/shiva-dark-frame.jpg";
+import heroImage from "@/assets/hero/shiva-led-frame-glow.jpg";
 
 export const HeroSection = () => {
   return (
@@ -45,7 +45,7 @@ export const HeroSection = () => {
           </motion.p>
         </div>
 
-        {/* Hero image */}
+        {/* Hero image - 1:1 on mobile */}
         <motion.div
           initial={{ opacity: 0, y: 24, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
