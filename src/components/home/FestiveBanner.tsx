@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Gift, ArrowRight } from "lucide-react";
-import diwaliImg from "@/assets/lifestyle/ganesha-gift-frame.jpg";
+import diwaliImg from "@/assets/lifestyle/diwali-festive.jpg";
 
 export const FestiveBanner = () => {
   return (
@@ -19,7 +19,7 @@ export const FestiveBanner = () => {
           <div className="relative">
             <img
               src={diwaliImg}
-              alt="Family gifting Ganesha LED photo frame during Diwali celebration with diyas and festive lights"
+              alt="Festive Diwali celebration with LED photo frames and gift boxes"
               className="w-full aspect-[4/3] sm:aspect-[16/7] md:aspect-[21/9] object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
@@ -51,7 +51,7 @@ export const FestiveBanner = () => {
                 size="lg"
                 className="btn-premium text-sm px-6 sm:px-8 h-11 sm:h-12"
               >
-                <Link to="/collections" className="gap-2">
+                <Link to="/collections/gift-sets" className="gap-2">
                   Shop Festive Gifts <ArrowRight className="h-4 w-4" />
                 </Link>
               </Button>
